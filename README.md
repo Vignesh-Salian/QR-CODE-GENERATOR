@@ -28,36 +28,6 @@ A simple and efficient Python-based QR Code Generator that converts any URL or t
 
 ---
 
-## 💻 Usage
-
-Run the script using Python:
-
-```bash
-python main.py
-```
-
-**Steps:**
-1. Enter the URL you want to encode.
-2. Enter the name for the output file.
-3. Your QR code will be saved in the directory!
-
----
-
-## 💻 Usage
-
-Run the script using Python:
-
-```bash
-python main.py
-```
-
-**Steps:**
-1. Enter the URL you want to encode.
-2. Enter the name for the output file.
-3. Your QR code will be saved in the directory!
-
----
-
 ## 👨‍💻 Author
 
 <p align="left">
